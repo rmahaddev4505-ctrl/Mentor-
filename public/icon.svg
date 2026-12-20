@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="C Mentor Sir">
+  <rect width="512" height="512" rx="96" fill="#0B0E14" />
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="none" stroke="#F59E0B" stroke-width="14" stroke-opacity="0.34" />
+  <path
+    d="M223 108a82 82 0 1 0 0 112"
+    transform="translate(0 92)"
+    fill="none"
+    stroke="#F59E0B"
+    stroke-width="34"
+    stroke-linecap="round"
+  />
+  <path
+    d="M284 212l59 44-59 44"
+    fill="none"
+    stroke="#FACC15"
+    stroke-width="30"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <line
+    x1="366"
+    y1="302"
+    x2="422"
+    y2="302"
+    stroke="#F59E0B"
+    stroke-width="28"
+    stroke-linecap="round"
+  />
+</svg>
